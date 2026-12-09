@@ -1,5 +1,4 @@
 <div align="center">
-  <img src="https://images.unsplash.com/photo-1639762681485-074b7f4ecbec?q=80&w=2832&auto=format&fit=crop" alt="ZeroVault Terminal" width="800" style="border-radius: 8px; margin-bottom: 20px;" />
   <h1>ZERO PROOF: Cryptographic Solvency Protocol</h1>
   <p><em>The Next-Generation, Zero-Knowledge Solvency Engine for Cryptocurrency Exchanges.</em></p>
   
